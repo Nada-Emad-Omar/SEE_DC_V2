@@ -1,0 +1,74 @@
+{
+  "bundle_path": "e:\\Digital Twin NTI\\Final Project\\Project\\Model\\AnomalyDetection\\model3_results_final\\saved_models\\model3_anomaly_detector_final.joblib",
+  "supported_tasks": [
+    "server_telemetry_anomaly",
+    "cooling_plant_residual_anomaly"
+  ],
+  "task1": {
+    "model": "Ensemble_PCA_Context",
+    "features": [
+      "ipmi_ambient",
+      "ipmi_ps_input_power_w",
+      "ipmi_p_power_w",
+      "ipmi_p_mem_power_w",
+      "ipmi_fan_rpm_avg",
+      "ipmi_fan_rpm_min",
+      "ganglia_cpu_util_pct",
+      "ganglia_mem_used_pct",
+      "ganglia_load_one",
+      "ganglia_gpu_power_sum_w",
+      "ganglia_gpu_temp_max_c",
+      "derived_power_per_fan_rpm",
+      "vertiv_avg_Supply_Air_Temperature",
+      "vertiv_avg_Fan_Speed",
+      "weather_temp_c"
+    ],
+    "thresholds": {
+      "selected_model": "Ensemble_PCA_Context",
+      "warn_fpr1pct": 3.605172634124756,
+      "crit_fpr0p2pct": 4.897387504577637
+    }
+  },
+  "task2": {
+    "model": "CatBoost_Residual",
+    "features": [
+      "weather_temp_c",
+      "weather_humidity_pct",
+      "logics_Tot_ict_kw",
+      "vertiv_avg_Fan_Speed",
+      "vertiv_avg_Compressor_Utilization",
+      "vertiv_avg_Free_Cooling_Status",
+      "schneider_Temp_mandata_c",
+      "schneider_Portata_1",
+      "outdoor_minus_chw_c",
+      "it_kw_per_flow",
+      "fan_x_comp",
+      "tod_sin",
+      "tod_cos",
+      "weather_temp_c_diff5m",
+      "weather_temp_c_rmean30m",
+      "logics_Tot_ict_kw_diff5m",
+      "logics_Tot_ict_kw_rmean30m",
+      "vertiv_avg_Compressor_Utilization_diff5m",
+      "vertiv_avg_Compressor_Utilization_rmean30m",
+      "schneider_Portata_1_diff5m",
+      "schneider_Portata_1_rmean30m"
+    ],
+    "thresholds": {
+      "selected_model": "CatBoost_Residual",
+      "warn_pct": 4.908169269561768,
+      "crit_pct": 5.644394659996032
+    }
+  },
+  "reload_verification": {
+    "PASS": true,
+    "max_diff_task1": 0.0,
+    "max_diff_task2": 0.0
+  },
+  "governance": {
+    "task1_overfitting_audit": "PASS",
+    "task1_conclusion": "WARNING",
+    "task2_overfitting_audit": "PASS",
+    "task2_conclusion": "WARNING"
+  }
+}

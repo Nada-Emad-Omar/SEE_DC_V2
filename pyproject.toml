@@ -1,0 +1,22 @@
+[project]
+name = "see-dc-app"
+version = "1.0.0"
+description = "SEE DC Portable Digital Twin — Live DB Stream & Offline Test Set Explorer (Streamlit)"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "streamlit>=1.50.0",
+    "pandas>=2.2.0,<3.0.0",
+    "numpy>=2.0.0,<3.0.0",
+    "plotly>=5.24.0",
+    "psycopg[binary]>=3.2.0",
+    "paho-mqtt>=2.1.0",
+    "python-dotenv>=1.0.1",
+    "joblib>=1.4.0",
+    "scikit-learn>=1.5.0",
+    "lightgbm>=4.5.0",
+    "xgboost>=2.1.0",
+    "catboost>=1.2.0",
+]
+
+[tool.uv]
+package = false

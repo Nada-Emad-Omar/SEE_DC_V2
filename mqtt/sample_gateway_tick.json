@@ -1,0 +1,107 @@
+{
+  "ts": "2022-06-28 04:24:00+00",
+  "source": "historical_replay",
+  "facility": {
+    "logics_Tot_kw": 1134.1,
+    "logics_Tot_ict_kw": 772.5,
+    "logics_cooling_power_kw": 361.6,
+    "logics_Pue_calc": 1.4681
+  },
+  "site_weather": {
+    "weather_temp_c": 21.52,
+    "weather_humidity_pct": 86.0,
+    "weather_wind_speed_ms": 1.54
+  },
+  "cooling_units": [
+    {
+      "unit_id": "cdz1",
+      "vertiv_Supply_Air_Temperature": 23.9,
+      "vertiv_Return_Air_Temperature": 24.5,
+      "vertiv_Supply_Air_Temperature_Set_Point": 15.0,
+      "vertiv_Return_Humidity": 49.5,
+      "vertiv_Fan_Speed": 60.0,
+      "vertiv_Compressor_Utilization": 0.0,
+      "vertiv_Free_Cooling_Status": 0.0
+    },
+    {
+      "unit_id": "cdz2",
+      "vertiv_Supply_Air_Temperature": 22.6,
+      "vertiv_Return_Air_Temperature": 25.1,
+      "vertiv_Supply_Air_Temperature_Set_Point": 15.0,
+      "vertiv_Return_Humidity": 50.5,
+      "vertiv_Fan_Speed": 60.0,
+      "vertiv_Compressor_Utilization": 0.0,
+      "vertiv_Free_Cooling_Status": 0.0
+    },
+    {
+      "unit_id": "cdz3",
+      "vertiv_Supply_Air_Temperature": 18.5,
+      "vertiv_Return_Air_Temperature": 24.5,
+      "vertiv_Supply_Air_Temperature_Set_Point": 15.0,
+      "vertiv_Return_Humidity": 49.4,
+      "vertiv_Fan_Speed": 60.0,
+      "vertiv_Compressor_Utilization": 0.0,
+      "vertiv_Free_Cooling_Status": 0.0
+    },
+    {
+      "unit_id": "cdz4",
+      "vertiv_Supply_Air_Temperature": 18.2,
+      "vertiv_Return_Air_Temperature": 26.2,
+      "vertiv_Supply_Air_Temperature_Set_Point": 15.0,
+      "vertiv_Return_Humidity": 50.2,
+      "vertiv_Fan_Speed": 60.0,
+      "vertiv_Compressor_Utilization": 48.0,
+      "vertiv_Free_Cooling_Status": 0.0
+    },
+    {
+      "unit_id": "cdz5",
+      "vertiv_Supply_Air_Temperature": 24.2,
+      "vertiv_Return_Air_Temperature": 25.3,
+      "vertiv_Supply_Air_Temperature_Set_Point": 18.0,
+      "vertiv_Return_Humidity": 53.2,
+      "vertiv_Fan_Speed": 60.0,
+      "vertiv_Compressor_Utilization": 0.0,
+      "vertiv_Free_Cooling_Status": 0.0
+    },
+    {
+      "unit_id": "cdz6",
+      "vertiv_Supply_Air_Temperature": 24.0,
+      "vertiv_Return_Air_Temperature": 24.9,
+      "vertiv_Supply_Air_Temperature_Set_Point": 18.0,
+      "vertiv_Return_Humidity": 51.9,
+      "vertiv_Fan_Speed": 60.0,
+      "vertiv_Compressor_Utilization": 0.0,
+      "vertiv_Free_Cooling_Status": 0.0
+    }
+  ],
+  "chiller_plant": [
+    {
+      "unit_id": "chiller_active",
+      "schneider_Temp_mandata_c": 16.2,
+      "schneider_Temp_ritorno_c": 22.3,
+      "schneider_Portata_1": 4925.0
+    }
+  ],
+  "servers": [
+    {"server_id": 180, "rack_id": 9, "z_slot": 0, "ipmi_ambient": 17.067, "ipmi_ps_input_power_w": 780.0, "ipmi_p_power_w": 280.67, "ipmi_p_mem_power_w": 41.33, "ipmi_fan_rpm_avg": 4325.0, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 25.1, "ganglia_gpu_power_sum_w": 161.12, "ganglia_gpu_temp_max_c": 40.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 181, "rack_id": 9, "z_slot": 1, "ipmi_ambient": 17.2, "ipmi_ps_input_power_w": 790.0, "ipmi_p_power_w": 289.33, "ipmi_p_mem_power_w": 48.67, "ipmi_fan_rpm_avg": 4325.0, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 25.1, "ganglia_gpu_power_sum_w": 160.16, "ganglia_gpu_temp_max_c": 39.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 182, "rack_id": 9, "z_slot": 2, "ipmi_ambient": 15.6, "ipmi_ps_input_power_w": 760.0, "ipmi_p_power_w": 262.0, "ipmi_p_mem_power_w": 58.0, "ipmi_fan_rpm_avg": 4333.3, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 25.1, "ganglia_gpu_power_sum_w": 155.38, "ganglia_gpu_temp_max_c": 37.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 183, "rack_id": 9, "z_slot": 3, "ipmi_ambient": 14.2, "ipmi_ps_input_power_w": 600.0, "ipmi_p_power_w": 89.33, "ipmi_p_mem_power_w": 36.0, "ipmi_fan_rpm_avg": 4358.3, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 3.5, "ganglia_gpu_power_sum_w": 212.05, "ganglia_gpu_temp_max_c": 33.5, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 184, "rack_id": 9, "z_slot": 4, "ipmi_ambient": 14.6, "ipmi_ps_input_power_w": 800.0, "ipmi_p_power_w": 100.67, "ipmi_p_mem_power_w": 38.67, "ipmi_fan_rpm_avg": 3300.0, "ipmi_fan_rpm_min": 3300.0, "ganglia_cpu_util_pct": 3.1, "ganglia_gpu_power_sum_w": 391.67, "ganglia_gpu_temp_max_c": 49.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 185, "rack_id": 9, "z_slot": 5, "ipmi_ambient": 14.0, "ipmi_ps_input_power_w": 616.67, "ipmi_p_power_w": 90.0, "ipmi_p_mem_power_w": 36.0, "ipmi_fan_rpm_avg": 4350.0, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 3.1, "ganglia_gpu_power_sum_w": 210.58, "ganglia_gpu_temp_max_c": 35.17, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 186, "rack_id": 9, "z_slot": 6, "ipmi_ambient": 14.4, "ipmi_ps_input_power_w": 500.0, "ipmi_p_power_w": 48.0, "ipmi_p_mem_power_w": 36.0, "ipmi_fan_rpm_avg": 4341.7, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 0.0, "ganglia_gpu_power_sum_w": 155.81, "ganglia_gpu_temp_max_c": 30.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 187, "rack_id": 9, "z_slot": 7, "ipmi_ambient": 14.6, "ipmi_ps_input_power_w": 510.0, "ipmi_p_power_w": 45.33, "ipmi_p_mem_power_w": 36.0, "ipmi_fan_rpm_avg": 4341.7, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 0.0, "ganglia_gpu_power_sum_w": 154.1, "ganglia_gpu_temp_max_c": 31.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 188, "rack_id": 9, "z_slot": 8, "ipmi_ambient": 16.0, "ipmi_ps_input_power_w": 810.0, "ipmi_p_power_w": 100.67, "ipmi_p_mem_power_w": 38.67, "ipmi_fan_rpm_avg": 4300.0, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 3.2, "ganglia_gpu_power_sum_w": 344.23, "ganglia_gpu_temp_max_c": 41.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 189, "rack_id": 9, "z_slot": 9, "ipmi_ambient": 17.667, "ipmi_ps_input_power_w": 586.67, "ipmi_p_power_w": 60.0, "ipmi_p_mem_power_w": 36.0, "ipmi_fan_rpm_avg": 4375.0, "ipmi_fan_rpm_min": 4333.3, "ganglia_cpu_util_pct": 0.0, "ganglia_gpu_power_sum_w": 222.11, "ganglia_gpu_temp_max_c": 37.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 190, "rack_id": 9, "z_slot": 10, "ipmi_ambient": 18.8, "ipmi_ps_input_power_w": 900.0, "ipmi_p_power_w": 296.0, "ipmi_p_mem_power_w": 38.0, "ipmi_fan_rpm_avg": 4375.0, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 75.0, "ganglia_gpu_power_sum_w": 249.75, "ganglia_gpu_temp_max_c": 45.67, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 191, "rack_id": 9, "z_slot": 11, "ipmi_ambient": 19.467, "ipmi_ps_input_power_w": 756.67, "ipmi_p_power_w": 170.67, "ipmi_p_mem_power_w": 39.33, "ipmi_fan_rpm_avg": 4341.7, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 24.9, "ganglia_gpu_power_sum_w": 240.98, "ganglia_gpu_temp_max_c": 42.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 192, "rack_id": 9, "z_slot": 12, "ipmi_ambient": 19.2, "ipmi_ps_input_power_w": 846.67, "ipmi_p_power_w": 304.67, "ipmi_p_mem_power_w": 74.0, "ipmi_fan_rpm_avg": 4333.3, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 99.9, "ganglia_gpu_power_sum_w": 165.92, "ganglia_gpu_temp_max_c": 42.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 193, "rack_id": 9, "z_slot": 13, "ipmi_ambient": 20.2, "ipmi_ps_input_power_w": 790.0, "ipmi_p_power_w": 88.67, "ipmi_p_mem_power_w": 38.0, "ipmi_fan_rpm_avg": 4375.0, "ipmi_fan_rpm_min": 4366.7, "ganglia_cpu_util_pct": 3.2, "ganglia_gpu_power_sum_w": 357.05, "ganglia_gpu_temp_max_c": 46.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 194, "rack_id": 9, "z_slot": 14, "ipmi_ambient": 19.8, "ipmi_ps_input_power_w": 563.33, "ipmi_p_power_w": 94.0, "ipmi_p_mem_power_w": 37.33, "ipmi_fan_rpm_avg": 4391.7, "ipmi_fan_rpm_min": 4366.7, "ganglia_cpu_util_pct": 3.1, "ganglia_gpu_power_sum_w": 156.42, "ganglia_gpu_temp_max_c": 37.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 195, "rack_id": 9, "z_slot": 15, "ipmi_ambient": 20.6, "ipmi_ps_input_power_w": 546.67, "ipmi_p_power_w": 66.67, "ipmi_p_mem_power_w": 36.0, "ipmi_fan_rpm_avg": 4341.7, "ipmi_fan_rpm_min": 4200.0, "ganglia_cpu_util_pct": 0.0, "ganglia_gpu_power_sum_w": 165.75, "ganglia_gpu_temp_max_c": 36.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 196, "rack_id": 9, "z_slot": 16, "ipmi_ambient": 20.867, "ipmi_ps_input_power_w": 823.33, "ipmi_p_power_w": 284.0, "ipmi_p_mem_power_w": 74.0, "ipmi_fan_rpm_avg": 4275.0, "ipmi_fan_rpm_min": 4200.0, "ganglia_cpu_util_pct": 100.0, "ganglia_gpu_power_sum_w": 164.02, "ganglia_gpu_temp_max_c": 44.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 197, "rack_id": 9, "z_slot": 17, "ipmi_ambient": 21.8, "ipmi_ps_input_power_w": 560.0, "ipmi_p_power_w": 70.0, "ipmi_p_mem_power_w": 36.0, "ipmi_fan_rpm_avg": 4350.0, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 0.0, "ganglia_gpu_power_sum_w": 166.92, "ganglia_gpu_temp_max_c": 39.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 198, "rack_id": 9, "z_slot": 18, "ipmi_ambient": 21.067, "ipmi_ps_input_power_w": 620.0, "ipmi_p_power_w": 88.0, "ipmi_p_mem_power_w": 36.0, "ipmi_fan_rpm_avg": 4308.3, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 3.2, "ganglia_gpu_power_sum_w": 229.65, "ganglia_gpu_temp_max_c": 40.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0},
+    {"server_id": 199, "rack_id": 9, "z_slot": 19, "ipmi_ambient": 23.133, "ipmi_ps_input_power_w": 643.33, "ipmi_p_power_w": 106.0, "ipmi_p_mem_power_w": 36.0, "ipmi_fan_rpm_avg": 4325.0, "ipmi_fan_rpm_min": 4300.0, "ganglia_cpu_util_pct": 3.2, "ganglia_gpu_power_sum_w": 230.36, "ganglia_gpu_temp_max_c": 44.0, "nagios_state_max": 0.0, "fan_fault_flag": 0.0}
+  ]
+}
